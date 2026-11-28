@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shafi's Pickles · Homemade Kerala pickles</title>
+  <meta name="description" content="Sharkara manga, prawn mango and pineapple achar, made in small batches in our kitchen in Kerala. Order on WhatsApp." />
+  <link rel="icon" href="assets/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;0,9..144,900;1,9..144,500;1,9..144,700&family=Outfit:wght@400;500;600;700&family=Noto+Sans+Malayalam:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+
+  <!-- Announcement bar -->
+  <div class="announce">
+    <div class="announce__track">
+      <span>Free shipping above ₹799</span><span>Cash on delivery</span><span>Order on WhatsApp: +91 97787 83788</span>
+      <span>Free shipping above ₹799</span><span>Cash on delivery</span><span>Order on WhatsApp: +91 97787 83788</span>
+      <span>Free shipping above ₹799</span><span>Cash on delivery</span><span>Order on WhatsApp: +91 97787 83788</span>
+      <span>Free shipping above ₹799</span><span>Cash on delivery</span><span>Order on WhatsApp: +91 97787 83788</span>
+    </div>
+  </div>
+
+  <!-- Nav -->
+  <header class="nav" id="nav">
+    <a href="#top" class="nav__logo" aria-label="Shafi's Pickles home"><img src="assets/logo.png" alt="Shafi's Pickles" /></a>
+    <nav class="nav__links" id="navLinks">
+      <a href="#shop">Shop</a>
+      <a href="#story">Our story</a>
+      <a href="#order">Order on WhatsApp</a>
+    </nav>
+    <div class="nav__actions">
+      <button class="icon-btn cart-btn" id="cartBtn" aria-label="Open basket">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 8h14l-1.2 11.1a2 2 0 0 1-2 1.9H8.2a2 2 0 0 1-2-1.9L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+      <button class="icon-btn burger" id="burger" aria-label="Menu"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="particles" id="particles" aria-hidden="true"></div>
+
+    <div class="hero__copy">
+      <p class="eyebrow">Homemade in Kerala</p>
+      <h1 class="hero__title">
+        <span class="line"><span>Kerala pickles,</span></span>
+        <span class="line"><span>made at <em>home.</em></span></span>
+      </h1>
+      <p class="hero__ml" lang="ml">നാടൻ രുചി, വീട്ടിലെ കൈപ്പുണ്യം</p>
+      <p class="hero__sub">Sharkara manga, prawn mango and pineapple achar. Made in small batches in our kitchen, packed by hand and delivered to your door.</p>
+      <div class="hero__cta">
+        <a href="#shop" class="btn btn--red">Shop pickles <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a href="#order" class="btn btn--ghost">Order on WhatsApp</a>
+      </div>
+    </div>
+
+    <div class="hero__stage">
+      <div class="stage__frame">
+        <video id="heroVideo" src="assets/hero.mp4" muted playsinline autoplay preload="auto"></video>
+      </div>
+
+      <div class="ready-card" id="readyCard">
+        <strong>Sharkara Manga Achar</strong>
+        <span class="ready-card__price">₹279 <small>· 400g</small></span>
+        <button class="btn btn--red btn--sm" data-add="sharkara">Add to basket</button>
+      </div>
+
+      <div class="rail" id="rail">
+        <div class="rail__bar"><i id="railFill"></i></div>
+        <ol>
+          <li data-step="0">Jar</li>
+          <li data-step="1">Mango</li>
+          <li data-step="2">Masala</li>
+          <li data-step="3">Pickle</li>
+        </ol>
+        <button class="replay" id="replay" aria-label="Replay video"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg></button>
+      </div>
+    </div>
+
+    <a href="#shop" class="scroll-cue" aria-label="Scroll down"><span></span></a>
+  </section>
+
+  <!-- Ribbon -->
+  <section class="ribbons" aria-hidden="true">
+    <div class="ribbon"><div class="ribbon__track">
+      <span>Sharkara Manga Achar</span><i>·</i><span lang="ml">ശർക്കര മാങ്ങ</span><i>·</i><span>Prawn Mango Pickle</span><i>·</i><span lang="ml">ചെമ്മീൻ മാങ്ങ</span><i>·</i><span>Pineapple Achar</span><i>·</i><span lang="ml">പൈനാപ്പിൾ</span><i>·</i>
+      <span>Sharkara Manga Achar</span><i>·</i><span lang="ml">ശർക്കര മാങ്ങ</span><i>·</i><span>Prawn Mango Pickle</span><i>·</i><span lang="ml">ചെമ്മീൻ മാങ്ങ</span><i>·</i><span>Pineapple Achar</span><i>·</i><span lang="ml">പൈനാപ്പിൾ</span><i>·</i>
+    </div></div>
+  </section>
+
+  <!-- SHOP -->
+  <section class="shop" id="shop">
+    <div class="section-head reveal">
+      <h2>Our pickles</h2>
+      <p>Three pickles in 400g jars. Every batch is made in our kitchen and packed by hand.</p>
+    </div>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <!-- STORY -->
+  <section class="story" id="story">
+    <div class="story__media reveal">
+      <div class="story__jar"><img src="assets/products/sharkara-manga.webp" alt="Sharkara Manga Achar jar" loading="lazy" /></div>
+    </div>
+    <div class="story__copy">
+      <h2 class="reveal">Made in our kitchen in Kerala</h2>
+      <p class="reveal">Shafi's started with the pickles we grew up eating at home. We still make them the same way: in small batches, with fresh ingredients, packed into jars by hand.</p>
+      <p class="reveal">Tried one? Tell us what you think on WhatsApp. We read every message.</p>
+    </div>
+  </section>
+
+  <!-- COMBO -->
+  <section class="combo reveal">
+    <div class="combo__inner">
+      <div class="combo__copy">
+        <h2>All three for ₹849</h2>
+        <p>Sharkara Manga, Prawn Mango and Pineapple. ₹977 if bought separately, so you save ₹128.</p>
+        <button class="btn btn--cream" data-add-combo>Add all three</button>
+      </div>
+      <div class="combo__jars" id="comboJars"></div>
+    </div>
+  </section>
+
+  <!-- WHATSAPP ORDER -->
+  <section class="wa" id="order">
+    <div class="wa__inner">
+      <div class="wa__copy reveal">
+        <h2>Order on WhatsApp</h2>
+        <p>Choose your jars here or from the shop above, then tap the button. WhatsApp opens with your order typed out. Add your name and address, send it, and we'll confirm delivery on chat.</p>
+        <ul class="wa__perks">
+          <li>Cash on delivery</li>
+          <li>Free shipping above ₹799</li>
+          <li>Message us first if you have questions</li>
+        </ul>
+      </div>
+      <div class="wa__card reveal">
+        <div class="wa__list" id="waList"></div>
+        <div class="wa__discount" id="waDiscount" hidden><span>All three offer</span><b></b></div>
+        <div class="wa__total"><span>Total</span><b id="waTotal">₹0</b></div>
+        <a class="btn btn--wa btn--block" id="waOrder" href="https://wa.me/919778783788" target="_blank" rel="noopener">
+          <svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.2.6 4.4 1.7 6.3L3.2 28.8l7.1-1.8c1.8 1 3.8 1.5 5.8 1.5 7 0 12.7-5.7 12.7-12.7S23 3 16 3Zm0 23.2c-1.9 0-3.7-.5-5.3-1.4l-.4-.2-4.2 1.1 1.1-4.1-.3-.4a10.4 10.4 0 0 1-1.6-5.6C5.3 9.8 10.1 5.2 16 5.2s10.5 4.7 10.5 10.5S21.8 26.2 16 26.2Zm5.8-7.8c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.7 5 .8.4 1.4.6 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.1-.3-.2-.6-.4Z"/></svg>
+          <span id="waLabel">Order on WhatsApp</span>
+        </a>
+        <p class="wa__note">or message us directly: <a href="https://wa.me/919778783788" target="_blank" rel="noopener">+91 97787 83788</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer__top">
+      <div>
+        <img src="assets/logo.png" alt="Shafi's Pickles" class="footer__logo" />
+        <p>Homemade pickles from Kerala.</p>
+      </div>
+      <div><h4>Shop</h4><a href="#shop">Sharkara Manga Achar</a><a href="#shop">Prawn Mango Pickle</a><a href="#shop">Pineapple Achar</a><a href="#order">All three for ₹849</a></div>
+      <div><h4>Contact</h4><a href="https://wa.me/919778783788" target="_blank" rel="noopener">WhatsApp: +91 97787 83788</a><a href="#order">Place an order</a></div>
+    </div>
+    <p class="footer__copy">© 2026 Shafi's Pickles</p>
+  </footer>
+
+  <a class="wa-float" href="https://wa.me/919778783788" target="_blank" rel="noopener" aria-label="Message us on WhatsApp">
+    <svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.2.6 4.4 1.7 6.3L3.2 28.8l7.1-1.8c1.8 1 3.8 1.5 5.8 1.5 7 0 12.7-5.7 12.7-12.7S23 3 16 3Zm0 23.2c-1.9 0-3.7-.5-5.3-1.4l-.4-.2-4.2 1.1 1.1-4.1-.3-.4a10.4 10.4 0 0 1-1.6-5.6C5.3 9.8 10.1 5.2 16 5.2s10.5 4.7 10.5 10.5S21.8 26.2 16 26.2Zm5.8-7.8c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.7 5 .8.4 1.4.6 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.1-.3-.2-.6-.4Z"/></svg>
+  </a>
+
+  <!-- BASKET DRAWER -->
+  <div class="overlay" id="overlay"></div>
+  <aside class="drawer" id="drawer" aria-label="Basket">
+    <div class="drawer__head">
+      <h3>Your basket</h3>
+      <button class="icon-btn" id="closeCart" aria-label="Close basket"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    </div>
+    <div class="ship">
+      <p id="shipMsg">Add ₹799 more for free shipping</p>
+      <div class="ship__bar"><i id="shipFill"></i></div>
+    </div>
+    <div class="drawer__items" id="cartItems"></div>
+    <div class="drawer__foot">
+      <div class="subtotal subtotal--discount" id="cartDiscount" hidden><span>All three offer</span><b></b></div>
+      <div class="subtotal"><span>Total</span><b id="subtotal">₹0</b></div>
+      <button class="btn btn--wa btn--block" id="checkout">
+        <svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.2.6 4.4 1.7 6.3L3.2 28.8l7.1-1.8c1.8 1 3.8 1.5 5.8 1.5 7 0 12.7-5.7 12.7-12.7S23 3 16 3Zm0 23.2c-1.9 0-3.7-.5-5.3-1.4l-.4-.2-4.2 1.1 1.1-4.1-.3-.4a10.4 10.4 0 0 1-1.6-5.6C5.3 9.8 10.1 5.2 16 5.2s10.5 4.7 10.5 10.5S21.8 26.2 16 26.2Zm5.8-7.8c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.7 5 .8.4 1.4.6 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.1-.3-.2-.6-.4Z"/></svg>
+        Checkout on WhatsApp
+      </button>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast" role="status"></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
